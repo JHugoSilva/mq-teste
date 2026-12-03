@@ -1,0 +1,45 @@
+# Dependências
+node_modules/
+.pnp/
+.pnp.*
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Builds e artefatos gerados
+dist/
+build/
+out/
+.next/
+coverage/
+*.tsbuildinfo
+
+# Docker / dados locais de banco
+pgdata/
+postgres-data/
+*.sqlite
+*.sqlite3
+
+# Logs e caches
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.eslintcache
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+.idea/
+*.swp
+*.swo
