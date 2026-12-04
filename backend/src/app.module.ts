@@ -2,8 +2,6 @@ import { Module } from '@nestjs/common';
 import { ConfigModule, ConfigService } from '@nestjs/config';
 import { TypeOrmModule } from '@nestjs/typeorm';
 import { createObserveModule } from '@nestjs/observe';
-import { AppController } from './app.controller.js';
-import { AppService } from './app.service.js';
 import { ItemListaEntity } from './lista/entities/item-lista.entity.js';
 import { HistoricoEntity } from './lista/entities/historico.entity.js';
 import { ListaModule } from './lista/lista.module.js';
@@ -36,7 +34,7 @@ export const { ObserveModule, ObserveInstrument } = createObserveModule();
     }),
     ListaModule,
   ],
-  controllers: [AppController],
-  providers: [AppService],
+  controllers: [],
+  providers: [],
 })
 export class AppModule { }
