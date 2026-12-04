@@ -20,7 +20,7 @@ export class ListaController {
 
   @Patch('itens/:id')
   async atualizar(
-    @Param('id') id: number,
+    @Param('id', ParseIntPipe) id: number,
     @Body() dto: AtualizarItemDto,
   ) {
     return this.listaService.atualizarItem(
